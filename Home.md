@@ -1,2 +1,2 @@
 # EFIP Wiki
-Welcome to the EFIP wiki!
+Tracking code for the extended freshman imaging project.
