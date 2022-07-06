@@ -1,3 +1,6 @@
-# [[EFIP]]
+# [[EFIP | Home]]
+* ## [[Getting Started]]
+  * [[Download Repository | Getting Started#Download Repository]]
+  * [[Setup | Getting Started#Setup]]
 * ## [[Docker Container]]
-* ## 
+  * [[Running a Container | Docker Container#Running a Container]]
