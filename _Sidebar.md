@@ -8,6 +8,7 @@
   * [[Notice | RTP#Important Warning]]
   * [[GStreamer | RTP#GStreamer]]
   * [[Running RTP on Nvidia Jetson Nano | RTP#Running RTP on Nvidia Jetson Nano]]
+  * [[Viewing an RTP Stream on the Host Computer | RTP#Viewing an RTP Stream on the Host Computer]]
 * ## [[Finding Your Computer's IP Address]]
   * [[SSH | Finding Your Computer's IP Address#Finding IP over SSH]]
   * [[Linux | Finding Your Computer's IP Address#Finding IP on Linux]]
