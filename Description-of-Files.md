@@ -27,12 +27,3 @@ maincode
 ├─── trackingwithserver.py
 └─── puck_tracker.py
 ```
-
----
-
-## RTSP
-### rtp_stream.py
-
-### test-launch.c
-
-### test-launc.py
