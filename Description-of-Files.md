@@ -30,13 +30,6 @@ maincode
 
 ---
 
-## Aruco Calibration
-### aruco_detect.py
-
-### aruco_generator.py
-
-### client_program.py
-
 ## RTSP
 ### rtp_stream.py
 
