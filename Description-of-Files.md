@@ -1,5 +1,8 @@
 ## Tree (As of writing this)
-Note that only relevant files are listed
+Note: that only relevant files are listed
+
+Any folders labeled _Attic contain deprecated code
+
 ```
 maincode
 ├─── Aruco Calibration
@@ -24,3 +27,19 @@ maincode
 ├─── trackingwithserver.py
 └─── puck_tracker.py
 ```
+
+---
+
+## Aruco Calibration
+### aruco_detect.py
+
+### aruco_generator.py
+
+### client_program.py
+
+## RTSP
+### rtp_stream.py
+
+### test-launch.c
+
+### test-launc.py
