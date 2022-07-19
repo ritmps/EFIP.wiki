@@ -1,5 +1,6 @@
 # [[EFIP | Home]]
 * ### [[Jetson-Nano-Initial-Setup]]
+  * [[Jetson-Nano-Initial-Setup]]
 * ### [[Getting Started]]
   * [[Download Repository | Getting Started#Download Repository]]
   * [[Setup | Getting Started#Setup]]
